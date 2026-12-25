@@ -37,7 +37,7 @@ input {
         drag false
         // drag-lock
         natural-scroll
-        accel-speed 0.65
+        accel-speed 0.59
         accel-profile "flat"
         // scroll-method "two-finger"
         click-method "button-areas"
@@ -291,7 +291,7 @@ spawn-sh-at-startup "sudo tlp start"
 spawn-sh-at-startup "sudo dinitctl restart ntpd"
 spawn-sh-at-startup "dms run" //dms because I use dinit and can't figure out how else to make it spawn at startup
 spawn-sh-at-startup "rfkill block bluetooth" // bluetooth
-
+spawn-sh-at-startup "kdeconnectd"
 
 hotkey-overlay {
     // Uncomment this line to disable the "Important Hotkeys" pop-up at startup.
